@@ -81,7 +81,7 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="534.4000000000001" y="198" xml:space="preserve"><tspan class="k">Frontend        </tspan><tspan class="d">: </tspan><tspan class="v">Next.js, React, Tailwind CSS</tspan></text>
 <text x="534.4000000000001" y="212" xml:space="preserve"><tspan class="k">Backend         </tspan><tspan class="d">: </tspan><tspan class="v">PostgreSQL, Supabase, Cloudflare Workers</tspan></text>
 <text x="534.4000000000001" y="226" xml:space="preserve"><tspan class="k">ML              </tspan><tspan class="d">: </tspan><tspan class="v">XGBoost, SHAP, embeddings, pgvector</tspan></text>
-<text x="534.4000000000001" y="240" xml:space="preserve"><tspan class="k">Tooling         </tspan><tspan class="d">: </tspan><tspan class="v">GitHub Actions, AI coding agents</tspan></text>
+<text x="534.4000000000001" y="240" xml:space="preserve"><tspan class="k">Tooling         </tspan><tspan class="d">: </tspan><tspan class="v">Git, GitHub Actions, Docker</tspan></text>
 <text class="h" x="534.4000000000001" y="268" xml:space="preserve">— WerkMatch ———————————————————————</text>
 <text x="534.4000000000001" y="282" xml:space="preserve"><tspan class="k">What            </tspan><tspan class="d">: </tspan><tspan class="v">Student-job platform for all of Germany</tspan></text>
 <text x="534.4000000000001" y="296" xml:space="preserve"><tspan class="k">Jobs            </tspan><tspan class="d">: </tspan><tspan class="v">~23,000 active, from official APIs &amp; feeds</tspan></text>

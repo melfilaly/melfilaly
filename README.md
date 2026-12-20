@@ -14,8 +14,7 @@ ideas into something people can actually use.
   university clinic, I work on data management, feature engineering and XGBoost models with SHAP explanations
   for a study on robot-assisted knee replacement. I also look after the lab's websites.
 - **🚀 Founder mindset** – I build [WerkMatch](https://www.werkmatch.app), a job platform only for student jobs in
-  Germany. I designed the product and its architecture and build it together with AI coding agents: I write the
-  specs, review every pull request and decide what ships.
+  Germany – from the idea and the architecture to the data pipeline, the design and the launch.
 - **🎓 Studies** – NLP, linguistics and software engineering; this semester also an Android app in Java.
 
 ### ✨ What excites me
